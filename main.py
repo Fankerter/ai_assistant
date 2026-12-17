@@ -22,7 +22,7 @@ BASE_DIR = Path(__file__).resolve().parent
 
 EMBEDDING_MODEL = "gemini-embedding-001"
 DIMENSIONS = 768
-CHAT_MODEL = "gemini-3.6-flash"
+CHAT_MODEL = "gemini-3.5-flash-lite"
 
 DATABASE_URL = os.environ["DATABASE_URL"]
 
